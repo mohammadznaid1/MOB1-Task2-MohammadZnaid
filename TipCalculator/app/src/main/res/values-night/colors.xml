@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="screen_background">#03212B</color>
+    <color name="primary_color">#FFAFCC</color>
+    <color name="text_color">#BCE5F5</color>
+    <color name="secondary_text">#D6C3CA</color>
+    <color name="input_background">#504247</color>
+    <color name="input_border">#D6C3CA</color>
+    <color name="result_color">#BCE5F5</color>
+    <color name="icon_color">#D6C3CA</color>
+    <color name="switch_track_on">#FFAFCC</color>
+    <color name="switch_thumb_on">#651334</color>
+    <color name="switch_track_off">#504247</color>
+    <color name="switch_thumb_off">#D6C3CA</color>
+</resources>
