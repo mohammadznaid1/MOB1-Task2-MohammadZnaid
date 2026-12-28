@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="screen_background">#141218</color>
+    <color name="header_background">#F9E44C</color>
+    <color name="header_text">#1C1B1F</color>
+    <color name="lemon_background">#294D38</color>
+    <color name="lemon_border">#83B995</color>
+    <color name="instruction_text">#E6E1E5</color>
+</resources>
